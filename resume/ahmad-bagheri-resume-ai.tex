@@ -128,7 +128,7 @@
       \item \textbf{TypeScript:} NestJS, Node.js, React, Next.js, TanStack Query
       \item \textbf{Data:} PostgreSQL, pgvector, Redis, MongoDB
       \item \textbf{Reliability:} retry/backoff, idempotency, webhooks, rate-limit handling, partial-failure recovery
-      \item \textbf{Infra:} Docker, Linux, Ansible, Coolify, GitLab CI/CD
+      \item \textbf{Infra:} Docker, Linux, Ansible, Dokploy, GitHub Actions, GitLab CI/CD
       \item \textbf{Languages:} English (fluent), German (A1)
     \end{itemize}
   \end{multicols}
@@ -141,13 +141,13 @@
   \section{Experience}
 
   \headingBf{ Barriertek (woodyportal.com) }{ Mar 2025 -- Present }
-  \headingIt{ Senior Full-Stack Developer }{ Remote (Toronto, Canada) }
+  \headingIt{ Senior Full-Stack Developer }{ Remote (Edmonton, Canada) }
   \companyDescription{ Manufacturer modernizing operations through a custom customer and production portal. }
   \begin{resume_list}
-    \item Sole engineer: designed and shipped an end-to-end TypeScript platform (NestJS API, React + TanStack Query frontend, PostgreSQL) used daily by non-technical staff: distributors, truckers, production workers, and the office team.
-    \item Built bi-directional sync with the company's ERP via REST APIs and webhooks; my first design hit rate limits and half-synced orders, so I rebuilt it two-phase (queue locally, reconcile via webhooks) with idempotency and visible failure states.
-    \item Replaced phone-based order coordination, whiteboard production scheduling, and per-team Excel sheets with a unified real-time dashboard.
-    \item Owned deployment infrastructure: Coolify, Linux, Ansible; CI/CD with Docker and GitLab.
+    \item Lead engineer (solo through 2025, then leading a second developer) of BarrierTek's operations platform: NestJS + PostgreSQL API, React web app, Expo mobile app.
+    \item Added AI-assisted bill-of-lading reading (OpenAI API) to the shipping workflow.
+    \item Made the NetSuite integration dependable: idempotent upserts keyed by NetSuite ID, real-time pushes plus an hourly reconcile, every scheduled sync in an audit log.
+    \item 1,250+ unit and integration tests and 239 Playwright browser tests gate every deploy in GitHub Actions; runs on Dokploy (DigitalOcean).
   \end{resume_list}
 
   \headingBf{ Dextrading }{ Dec 2022 -- Apr 2025 }
@@ -165,7 +165,6 @@
   \companyDescription{ Educational technology platform with a multi-language user base. }
   \begin{resume_list}
     \item Built the multi-language Next.js frontend with server-side rendering for performance and SEO.
-    \item Configured CI/CD pipelines with Portainer, Docker, and GitLab.
   \end{resume_list}
 
   \headingBf{ Chargoon }{ Feb 2020 -- Aug 2021 }
@@ -181,7 +180,12 @@
   \companyDescription{ PWA-based fitness video streaming startup (now defunct). }
   \begin{resume_list}
     \item Built the Angular front-end with HLS streaming, including PWA install and offline capabilities.
-    \item Dockerized the frontend deployment, cutting daily deployment time substantially.
   \end{resume_list}
+
+  \section{Open Source}
+  \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=30pt, topsep=0pt]
+    \item \textbf{Linux kernel:} airplane-mode LED fix applied (platform/x86), mute-LED quirk accepted (ALSA), touchpad LED in review.
+    \item \textbf{Dokploy:} reported high-severity advisory GHSA-qxjv-6cvh-32c6 (fix merged); libfprint driver for VFS495 readers.
+  \end{itemize}
 
 \end{document}

@@ -116,12 +116,12 @@
   }
 
   \tinysection{Summary}
-  Senior full-stack engineer who owns production. 7+ years shipping TypeScript applications (NestJS, React/Next.js) and the infrastructure they run on (Docker, Linux, Ansible, self-hosted PaaS (Coolify), and GitLab/Jenkins CI/CD). Comfortable being the person who designs the system, deploys it, and keeps it up. Open to full-time and contract engagements.
+  Senior full-stack engineer who owns production. 7+ years shipping TypeScript applications (NestJS, React/Next.js) and the infrastructure they run on (Docker, Linux, Ansible, self-hosted PaaS (Dokploy), and GitHub Actions, GitLab and Jenkins CI/CD). Comfortable being the person who designs the system, deploys it, and keeps it up. Open to full-time and contract engagements.
 
   \section{Skills}
   \begin{multicols}{2}
     \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=10pt, label={}]
-      \item \textbf{Infra \& DevOps:} Docker, Linux, Ansible, Coolify, Portainer, GitLab CI, Jenkins
+      \item \textbf{Infra \& DevOps:} Docker, Linux, Ansible, Dokploy, Portainer, GitHub Actions, GitLab CI, Jenkins
       \item \textbf{Cloud:} AWS, GCP (working knowledge), self-hosted VPS
       \item \textbf{Backend:} NestJS, Node.js, TypeScript, Python, Django, PostgreSQL, Redis
       \item \textbf{Frontend:} React, Next.js, TypeScript, TanStack Query
@@ -134,13 +134,13 @@
   \section{Experience}
 
   \headingBf{ Barriertek (woodyportal.com) }{ Mar 2025 -- Present }
-  \headingIt{ Senior Full-Stack Developer }{ Remote (Toronto, Canada) }
+  \headingIt{ Senior Full-Stack Developer }{ Remote (Edmonton, Canada) }
   \companyDescription{ Manufacturer modernizing operations through a custom customer and production portal. }
   \begin{resume_list}
-    \item Owned production end-to-end: Coolify on Linux, PostgreSQL, Ansible for host config, Docker images, and GitLab CI: the platform a Canadian manufacturer actually runs on.
-    \item Sole engineer: designed and shipped the TypeScript application itself (NestJS API, React + TanStack Query frontend, planned React Native mobile app with QR-based warehouse workflows).
-    \item Built bi-directional sync with the company's ERP via REST APIs and webhooks, handling rate limits, partial-data states, and two-phase syncing.
-    \item Replaced phone-based order coordination, whiteboard production scheduling, and per-team Excel sheets with a unified real-time dashboard for distributors, truckers, production workers, and the office team.
+    \item Own production: Dokploy on a hardened DigitalOcean server (Ansible, firewall, key-only SSH), managed PostgreSQL, S3, backups.
+    \item CI gate in GitHub Actions: unit, integration and Playwright tests, security and schema-drift checks; Android builds signed in CI.
+    \item GlitchTip and Uptime Kuma alerting, DMARC and DNSSEC; a server audit closed two internet-exposed database ports.
+    \item Lead engineer (solo through 2025, then leading a second developer) of the app: NestJS + PostgreSQL API, React web app, Expo mobile app, live NetSuite sync.
   \end{resume_list}
 
   \headingBf{ Dextrading }{ Dec 2022 -- Apr 2025 }
@@ -158,7 +158,6 @@
   \headingIt{ Full-Stack Developer }{ Remote (Sumqayit, Azerbaijan) }
   \companyDescription{ Educational technology platform with a multi-language user base. }
   \begin{resume_list}
-    \item Configured CI/CD pipelines with Portainer, Docker, and GitLab for a multi-language production app.
     \item Built the Next.js frontend with server-side rendering for performance and SEO.
     \item Implemented React Beautiful DnD for drag-and-drop workflows in an exam-creation tool.
     \item Consulted on backend performance optimization, reducing API latencies on hot paths.
@@ -169,7 +168,6 @@
   \companyDescription{ Enterprise software vendor delivering business solutions to mid-market and enterprise customers. }
   \begin{resume_list}
     \item Migrated legacy modules to a React + .NET stack as part of a 15-engineer team, while shipping new features driven by customer requests.
-    \item Drove code-review practices that tightened defect rates and review cycle times.
     \item Enhanced backend logic in .NET, delivering measurable throughput improvements on transaction-heavy modules.
   \end{resume_list}
 
@@ -177,9 +175,14 @@
   \headingIt{ Frontend Developer }{ Tehran, Iran }
   \companyDescription{ PWA-based fitness video streaming startup (now defunct). }
   \begin{resume_list}
-    \item Dockerized the frontend deployment, cutting daily deployment time substantially.
     \item Built the Angular front-end with HLS streaming, including PWA install and offline capabilities.
     \item Designed and shipped a CMS dashboard for content upload and curation workflows.
   \end{resume_list}
+
+  \section{Open Source}
+  \begin{itemize}[itemsep=-2px, parsep=1pt, leftmargin=30pt, topsep=0pt]
+    \item \textbf{Linux kernel:} airplane-mode LED fix applied (platform/x86), mute-LED quirk accepted (ALSA), touchpad LED in review.
+    \item \textbf{Dokploy:} reported high-severity advisory GHSA-qxjv-6cvh-32c6 (fix merged); libfprint driver for VFS495 readers.
+  \end{itemize}
 
 \end{document}
