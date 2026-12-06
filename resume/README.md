@@ -14,7 +14,7 @@ matches the job. Do not send the ERP variant to a generic React/Node listing.
 | `ahmad-bagheri-resume-ai.tex` | LLM-platform / agent-engineering / AI-native product roles. Leads with Loam and the Dextrading AI API. Never add tools not actually used (Langfuse, Airflow, etc.). | `ahmadcodes.com/ahmad-bagheri-resume-ai.pdf` |
 | `ahmad-bagheri-resume-backend.tex` | Backend Engineer / API Developer roles (Node/NestJS, PostgreSQL, GraphQL, integration reliability). Frontend demoted to one line. | `ahmadcodes.com/ahmad-bagheri-resume-backend.pdf` |
 
-Keep them in sync when adding new experience. Change the facts in all five,
+Keep them in sync when adding new experience. Change the facts in all seven,
 or the variants will drift.
 
 ## Build
@@ -31,6 +31,18 @@ Or directly:
 ./resume/build.sh
 ./resume/build.sh --previews
 ```
+
+## Word copies
+
+Some recruiters ask for a Word file. `tex2docx.py` writes a plain,
+ATS-friendly `.docx` next to any variant, from the same `.tex`, with the
+standard library only:
+
+```bash
+python3 resume/tex2docx.py resume/ahmad-bagheri-resume-fullstack.tex
+```
+
+The `.docx` files are build output and are not committed.
 
 ## Editing
 

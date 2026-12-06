@@ -56,3 +56,6 @@ REMINDERS.md
 TODO.md
 private/
 .private/
+
+# Word copies of the resume (built by resume/tex2docx.py)
+resume/*.docx
