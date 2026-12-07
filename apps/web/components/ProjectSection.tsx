@@ -14,15 +14,16 @@ const projects: Project[] = [
   {
     name: "Woody Portal",
     description:
-      "Manufacturer customer and production portal for Barriertek. Replaces phone-tag, whiteboard production scheduling, and Excel-shuffling between distributors, truckers, production workers, and the office team with a single dashboard. End-to-end TypeScript: NestJS API, React + TanStack frontend, planned React Native mobile app, and bi-directional NetSuite integration via SuiteScript RESTlets. Live with internal users; full external rollout Oct 2026.",
+      "Customer and production system for Barriertek, a fire-retardant lumber manufacturer. One real-time system for the office, yards, production and truckers in place of phone calls, whiteboards and Excel: orders, production scheduling, truck slot booking and AI-read bills of lading. NestJS and PostgreSQL API, React web app, Expo mobile app, and a live two-way NetSuite sync via SuiteScript RESTlets. 1,250+ automated tests and 239 browser tests gate every deploy. Staff rollout December 2026.",
     stack: ["TypeScript", "NestJS", "React", "PostgreSQL", "NetSuite", "SuiteScript"],
     image: { src: "/images/woody-production.png", alt: "Woody Portal production calendar" },
   },
   {
-    name: "Loam - Startup Discovery OS",
+    name: "Galust",
+    href: "https://galust.app/en",
     description:
-      "Personal research pipeline that runs 24/7: ingests problem-signal posts from Reddit, Hacker News, and GitHub Issues, filters and clusters them (embeddings, pgvector, UMAP/HDBSCAN), scores each cluster with an explainable formula, summarizes with Claude, and delivers a weekly email/Telegram digest with one-click Notion export. FastAPI, Arq workers, React 19. Developed strictly by hand; AI reviews the diffs, it doesn't write them. Open-source release planned.",
-    stack: ["Python", "FastAPI", "PostgreSQL", "pgvector", "Claude API", "React"],
+      "Spoken-Armenian course for people who just moved to Yerevan: real situations in the order they happen (airport, taxi, SIM card, pharmacy, landlord, bank, migration office), native audio for every phrase, reviewed by native speakers. Next.js web app and Expo app for Android and iOS on one TypeScript monorepo, with a NestJS API on PostgreSQL. Live at galust.app.",
+    stack: ["TypeScript", "Next.js", "Expo", "NestJS", "PostgreSQL"],
   },
   {
     name: "netsuite-restlet-typescript",

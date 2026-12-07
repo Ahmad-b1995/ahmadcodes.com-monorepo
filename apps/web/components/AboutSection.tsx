@@ -37,10 +37,9 @@ const AboutSection = () => {
             migrating legacy modules to a React + .NET stack alongside a 15-engineer team.
           </p>
           <p className="mb-4 text-slate-700 dark:text-slate-400">
-            Outside client work I build <span className="text-slate-800 dark:text-slate-300">Loam</span>, a
-            startup-discovery pipeline (FastAPI, pgvector, Claude) that mines problem signals from Reddit and
-            Hacker News into a weekly scored digest. I work through AI coding agents daily, but Loam is written
-            strictly by hand: AI reviews the diffs, it doesn&apos;t write them.
+            Outside client work I build <span className="text-slate-800 dark:text-slate-300">Galust</span>, a
+            spoken-Armenian course for people who just moved to Yerevan, live on the web with Android next. I work
+            through AI coding agents daily and review everything that ships.
           </p>
           <p className="mb-4 text-slate-700 dark:text-slate-400">
             I&apos;m comfortable owning architecture, infrastructure, and delivery end-to-end, from Postgres
