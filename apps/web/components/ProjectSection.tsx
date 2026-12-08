@@ -22,8 +22,8 @@ const projects: Project[] = [
     name: "Galust",
     href: "https://galust.app/en",
     description:
-      "Spoken-Armenian course for people who just moved to Yerevan: real situations in the order they happen (airport, taxi, SIM card, pharmacy, landlord, bank, migration office), native audio for every phrase, reviewed by native speakers. Next.js web app and Expo app for Android and iOS on one TypeScript monorepo, with a NestJS API on PostgreSQL. Live at galust.app.",
-    stack: ["TypeScript", "Next.js", "Expo", "NestJS", "PostgreSQL"],
+      "Spoken-Armenian course for people who just moved to Yerevan: real situations in the order they happen (airport, taxi, SIM card, pharmacy, landlord, bank, migration office), native audio for every phrase, reviewed by native speakers. Next.js web app and Expo app for Android and iOS in one Turborepo monorepo, with a FastAPI (Python) API on PostgreSQL. Live at galust.app.",
+    stack: ["TypeScript", "Next.js", "Expo", "Python", "FastAPI", "PostgreSQL"],
   },
   {
     name: "netsuite-restlet-typescript",
